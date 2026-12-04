@@ -1,0 +1,25 @@
+/* REGEXIA · 紫+粉 · 上下分区 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:linear-gradient(180deg,#faf5ff 0%,#fdf2f8 100%);color:#2d1b4e;font-family:-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+.studio{max-width:900px;margin:0 auto;padding:44px 24px 70px}
+header{display:flex;align-items:baseline;gap:16px;margin-bottom:30px}
+.logo{font-family:ui-monospace,monospace;font-size:26px;font-weight:800;letter-spacing:4px;color:#7c3aed}
+.sub{font-family:ui-monospace,monospace;font-size:9px;letter-spacing:2px;color:#b794d4}
+.pattern-row{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #7c3aed;border-radius:12px;padding:10px 16px;margin-bottom:16px;box-shadow:0 4px 20px rgba(124,58,237,.1)}
+.slash{font-family:ui-monospace,monospace;font-size:22px;color:#c084fc}
+#pat{flex:1;border:0;outline:none;font-family:ui-monospace,monospace;font-size:16px;color:#2d1b4e;min-width:0}
+.flags{width:70px;border:0;border-left:2px solid #ede9fe;outline:none;font-family:ui-monospace,monospace;font-size:14px;color:#db2777;padding-left:12px}
+.quick{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.quick span{font-family:ui-monospace,monospace;font-size:10px;background:#fff;border:1px solid #e9d5ff;padding:5px 10px;border-radius:12px;color:#7c3aed;cursor:pointer}
+.quick span:hover{background:#7c3aed;color:#fff}
+#text{width:100%;min-height:180px;background:#fff;border:2px solid #e9d5ff;border-radius:12px;padding:18px;font-family:ui-monospace,monospace;font-size:13px;line-height:1.8;color:#2d1b4e;outline:none;resize:vertical}
+#text:focus{border-color:#db2777}
+.results{margin-top:22px;background:#fff;border:2px solid #fbcfe8;border-radius:12px;overflow:hidden}
+.rh{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#fdf2f8;border-bottom:1px solid #fbcfe8;font-family:ui-monospace,monospace;font-size:10px;letter-spacing:2px;color:#db2777}
+.rh b{font-size:16px}
+.matches{padding:16px 18px;min-height:80px;font-family:ui-monospace,monospace;font-size:12px;line-height:1.9;word-break:break-all;color:#6b7280}
+.matches mark{background:#fbcfe8;color:#9d174d;padding:2px 4px;border-radius:3px;font-weight:600}
+.mitem{padding:4px 0;border-bottom:1px dashed #f3e8ff}
+.mitem:last-child{border:0}
+.mitem small{color:#a78bfa;margin-right:10px}
+@media(max-width:600px){.logo{font-size:20px}.sub{display:none}#pat{font-size:13px}}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REGEXIA · 正则工坊</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%237c3aed'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='monospace'>.*</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="studio">
+  <header><span class="logo">REGEXIA</span><span class="sub">REGULAR EXPRESSION WORKSHOP</span></header>
+  <div class="pattern-row">
+    <span class="slash">/</span><input type="text" id="pat" spellcheck="false" placeholder="输入正则表达式" value="\b\w+@\w+\.\w+\b"><span class="slash">/</span>
+    <input type="text" id="flags" class="flags" value="g" spellcheck="false" placeholder="flags">
+  </div>
+  <div class="quick" id="quick"></div>
+  <textarea id="text" spellcheck="false" placeholder="输入测试文本…">Contact us at hello@example.com or support@test.org for help.</textarea>
+  <div class="results"><div class="rh"><span>MATCHES</span><b id="count">0</b></div><div class="matches" id="matches"></div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
